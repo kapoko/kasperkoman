@@ -45,7 +45,7 @@ jobs:
             sudo rsync -a --delete wordpress/plugins/kasper-content/ data/wordpress/wp-content/plugins/kasper-content/
             sudo chown -R 33:33 data/wordpress/wp-content/plugins/kasper-content
 
-            docker compose pull db
+            docker compose pull db wpcli
             docker compose build --pull
             docker compose up -d
             docker compose run --rm wpcli core update

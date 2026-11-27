@@ -1,4 +1,4 @@
-FROM node:24-trixie-slim
+FROM node:26-trixie-slim
 
 WORKDIR /app
 COPY package.json package-lock.json ./
